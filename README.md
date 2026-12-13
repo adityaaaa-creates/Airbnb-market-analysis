@@ -1,2 +1,7 @@
-# Airbnb-market-analysis
-SQL, Python and Power BI analysis of Inside Airbnb data
+# Airbnb Market Analysis
+
+## Business Question
+Which neighbourhoods and room types earn the most, what factors drive listing prices, and which hosts perform best?
+
+## Tools
+SQL, Python (pandas), Power BI
