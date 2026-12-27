@@ -43,6 +43,8 @@ LIMIT 10;
 /*Insight: De Pijp - Rivierenbuurt has the highest average price at 371.98 EUR 
 across 640 listings.*/
 
+
+
 --4. Checking which listing columns hold the superhost flag and ratings
 
 SELECT host_is_superhost,
